@@ -1,0 +1,27 @@
+
+[Insert Search Bar]
+
+
+<form id="tfnewsearch" method="get" action="http://www.google.com">
+		        <input type="text" id="tfq" class="tftextinput2" name="q" size="21" maxlength="120" value="Search Google..."><input type="submit" value=">" class="tfbutton2">
+		</form>
+		<div class="tfclear"></div>
+	</div>
+
+//:in the action=" "> swap out google for whatever search engine you want to use. maxlength "0" will set the amount of character aloud within the text box you can edit the place holder how ever you want .
+
+[Text Links]
+<p class="sub-heading"><a href="(Set URL/FilePath)">Pictures</a></span>
+
+//:<a href="" Place Url for website or a file path that you want this text to open up to when it is clicked .
+
+[Date and Time]
+
+<script>
+var d = new Date();
+document.getElementById("demo").innerHTML = d;
+</script>
+
+//:This is a clock script at least that what I am going to call it place inside of your HTML possible for a website site that does weather so you can give the current time .
+
+[ 
